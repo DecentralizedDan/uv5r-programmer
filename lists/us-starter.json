@@ -1,0 +1,79 @@
+{
+  "title": "UV-5R Radio Guide",
+  "subtitle": "US starter channel set",
+  "lede": "How to use your programmed UV-5R, and what's on every channel: national calling channels, weather, walkie-talkie, and marine.",
+  "emergency": "Call 911 first if you can. For weather alerts, go to <b>channel 30</b> or <b>31</b>. To reach other ham operators, use <b>channel 10</b> (146.520).",
+  "keypad_example": [
+    "030",
+    "weather"
+  ],
+  "groups": [
+    {
+      "id": "call",
+      "from": 10,
+      "to": 19,
+      "label": "Calling & emergency",
+      "print_note": "",
+      "blurb": "Where people listen first. Start here to find someone.",
+      "map": "Calling & emergency"
+    },
+    {
+      "id": "ham",
+      "from": 20,
+      "to": 29,
+      "label": "Ham simplex",
+      "print_label": "Ham simplex (radio-to-radio)",
+      "print_note": "license to talk",
+      "blurb": "Radio-to-radio, no tower. Range is a few miles, more from high ground.",
+      "map": "Ham radio-to-radio, 25 = Space Station"
+    },
+    {
+      "id": "wx",
+      "from": 30,
+      "to": 39,
+      "label": "Weather",
+      "print_label": "NOAA weather",
+      "print_note": "listen only",
+      "blurb": "NOAA weather radio, broadcasting forecasts and alerts around the clock.",
+      "map": "NOAA weather"
+    },
+    {
+      "id": "frs",
+      "from": 40,
+      "to": 69,
+      "label": "FRS",
+      "print_label": "FRS walkie-talkie",
+      "print_note": "listen only",
+      "blurb": "The channels store-bought walkie-talkies use. Listen-only in this list. Channel number = FRS number + 39.",
+      "map": "FRS walkie-talkie 1–22 (FRS # + 39)"
+    },
+    {
+      "id": "murs",
+      "from": 70,
+      "to": 79,
+      "label": "MURS",
+      "print_note": "listen only",
+      "blurb": "Business and farm radio band. Sometimes busy with store and warehouse radios.",
+      "map": "MURS 1–5"
+    },
+    {
+      "id": "mar",
+      "from": 80,
+      "to": 99,
+      "label": "Marine",
+      "print_label": "Marine VHF",
+      "print_note": "listen only",
+      "blurb": "Boat and ship channels.",
+      "map": "Marine (16, 9, 22A, 13, 14, 12)"
+    }
+  ],
+  "glossary": [],
+  "notes": [
+    {
+      "title": "Add your local repeaters",
+      "html": "Look up repeaters near you on RepeaterBook, then add them to channels 1–9 of the list (copy the list file and give it your area's name)."
+    }
+  ],
+  "print_foot": "",
+  "footer": "Frequencies follow FCC allocations. Check local rules before transmitting."
+}

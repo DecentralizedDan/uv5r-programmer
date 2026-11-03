@@ -1,0 +1,59 @@
+Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,Mode,TStep,Skip,Power,Comment
+1,K6LI V,145.310000,-,0.600000,Tone,88.5,88.5,023,NN,FM,5.00,,4.0W,K6LI Vallejo 2m (IRLP)
+2,K6LI U,442.425000,+,5.000000,Tone,88.5,88.5,023,NN,FM,5.00,,4.0W,K6LI Vallejo 70cm
+3,BEN 1,442.750000,+,5.000000,Tone,100.0,100.0,023,NN,FM,5.00,,4.0W,"KR6BEN Benicia ARC primary; net Mon 7:30pm, daily 10am"
+4,BEN 2,441.250000,+,5.000000,Tone,100.0,100.0,023,NN,FM,5.00,,4.0W,KR6BEN Benicia ARC secondary; net last Mon of month
+5,DIABLO,147.060000,+,0.600000,Tone,100.0,100.0,023,NN,FM,5.00,,4.0W,W6CX Mt Diablo ARC
+6,VACA 1,145.470000,-,0.600000,Tone,127.3,127.3,023,NN,FM,5.00,,4.0W,W6VVR Mt Vaca (ARES)
+7,VACA 2,147.000000,-,0.600000,Tone,136.5,136.5,023,NN,FM,5.00,,4.0W,K6MVR Mt Vaca Radio Club
+8,SOL ARS,441.150000,+,5.000000,Tone,77.0,77.0,023,NN,FM,5.00,,4.0W,Solano County ARES calling
+10,CALL 2M,146.520000,,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,National 2m simplex calling (license to TX)
+11,CALL70,446.000000,,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,National 70cm simplex calling (license to TX)
+12,GMRS 20,462.675000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,GMRS/FRS 20 travel & emergency calling (callers use 141.3 tone)
+13,CH3 PRJ,462.612500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS 3 'Channel 3 Project' neighborhood emergency calling
+14,MAR 16,156.800000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Marine distress & hailing, listen only"
+15,MAR 9,156.450000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Marine boater calling, listen only"
+20,SMPLX 1,146.550000,,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,2m simplex
+21,SMPLX 2,146.580000,,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,2m simplex
+22,SMPLX 3,446.500000,,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,70cm simplex
+25,ISS,145.800000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Space station downlink, listen only"
+30,WX 1,162.550000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"NOAA weather radio, receive only"
+31,WX 2,162.400000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"NOAA weather radio, receive only"
+32,WX 3,162.475000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"NOAA weather radio, receive only"
+33,WX 4,162.425000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"NOAA weather radio, receive only"
+34,WX 5,162.450000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"NOAA weather radio, receive only"
+35,WX 6,162.500000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"NOAA weather radio, receive only"
+36,WX 7,162.525000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"NOAA weather radio, receive only"
+40,FRS 1,462.562500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+41,FRS 2,462.587500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+42,FRS 3,462.612500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+43,FRS 4,462.637500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+44,FRS 5,462.662500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+45,FRS 6,462.687500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+46,FRS 7,462.712500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+47,FRS 8,467.562500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+48,FRS 9,467.587500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+49,FRS 10,467.612500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+50,FRS 11,467.637500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+51,FRS 12,467.662500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+52,FRS 13,467.687500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+53,FRS 14,467.712500,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+54,FRS 15,462.550000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+55,FRS 16,462.575000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+56,FRS 17,462.600000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+57,FRS 18,462.625000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+58,FRS 19,462.650000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+59,FRS 20,462.675000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+60,FRS 21,462.700000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+61,FRS 22,462.725000,,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,FRS/GMRS walkie-talkie channel
+70,MURS 1,151.820000,off,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,"MURS, listen only"
+71,MURS 2,151.880000,off,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,"MURS, listen only"
+72,MURS 3,151.940000,off,0.000000,,88.5,88.5,023,NN,NFM,5.00,,1.0W,"MURS, listen only"
+73,MURS 4,154.570000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,1.0W,"MURS, listen only"
+74,MURS 5,154.600000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,1.0W,"MURS, listen only"
+80,MAR 16,156.800000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Marine VHF, listen only: Distress/hailing"
+81,MAR 9,156.450000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Marine VHF, listen only: Boater calling"
+82,MAR 22A,157.100000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Marine VHF, listen only: Coast Guard liaison"
+83,MAR 13,156.650000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Marine VHF, listen only: Bridge-to-bridge ships"
+84,MAR 14,156.700000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Marine VHF, listen only: SF Vessel Traffic Service"
+85,MAR 12,156.600000,off,0.000000,,88.5,88.5,023,NN,FM,5.00,,4.0W,"Marine VHF, listen only: SF Vessel Traffic Service"

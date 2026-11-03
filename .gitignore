@@ -1,0 +1,8 @@
+# radio backups contain each radio's own memory and settings
+backups/
+*.img
+# generated guides (rebuild with ./make_guides.py)
+out/
+.last-list
+__pycache__/
+*.pyc
